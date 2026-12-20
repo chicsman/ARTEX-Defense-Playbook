@@ -10,7 +10,7 @@ Human-speed triage loses that race. The design goal is therefore **reversible, a
 
 ## What's in the playbook (summary)
 
-The full playbook is 1,160 lines of implementation detail. This repo summarises its structure and design; the detection queries and tenant-specific configuration are not published.
+The full playbook is 1,160 lines of implementation detail. A public redacted edition is in this repo as [`PLAYBOOK-REDACTED.md`](PLAYBOOK-REDACTED.md) — structure, threat model, kill-chain mapping, phase design, and detection/SOAR design intact, with detection queries, watchlist contents, thresholds, and tenant-specific configuration withheld.
 
 - **Threat model and kill chain:** a 10-stage kill chain mapped stage-by-stage to MITRE ATT&CK and to the specific control that breaks each stage.
 - **Phases 0–9:** preparation and rollback-first change discipline; exposure reduction (Kudu/SCM lockdown, anonymous-upload and SSRF controls, API auth/IDOR, secrets in front ends); identity speed-breakers (phishing-resistant MFA, Entra ID Protection auto-remediation, PIM with no standing privilege, app-consent and federation lockdown, workload-identity hygiene); endpoint/runtime hardening (Defender ASR audit-to-block, AIR levels, application control); Defender XDR Automatic Attack Disruption configured deliberately, with an exclusion register as the guardrail that makes automation safe to enable; network/egress segmentation (server egress default-deny as the anti-exfiltration control, DNS filtering, tunnel detection); Azure cloud hardening; and deception (canary credentials, canary files, honeypots).
@@ -26,8 +26,8 @@ The full playbook is 1,160 lines of implementation detail. This repo summarises 
 
 ## Status
 
-Complete playbook, written for implementation by the defending team. This summary describes the design; the full document, detection logic, and configuration detail are held back deliberately — they describe a live defensive posture.
+Complete playbook, written for implementation by the defending team. The redacted public edition is published here; the full document, detection logic, and configuration detail are held back deliberately — they describe a live defensive posture.
 
 ## My part
 
-Commissioned and owned by Me from my role defending an organization on the Microsoft security stack. The playbook was drafted with AI assistance under my direction, grounded in the public FBI and Microsoft reporting cited above; implementation in my environment is mine.
+Commissioned and owned by Richard Orie from my role defending an organisation on the Microsoft security stack. The playbook was drafted with AI assistance under my direction, grounded in the public FBI and Microsoft reporting cited above; implementation in my environment is mine.
