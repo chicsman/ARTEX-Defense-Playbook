@@ -30,4 +30,4 @@ Complete playbook, written for implementation by the defending team. The redacte
 
 ## My part
 
-Commissioned and owned by Richard Orie from my role defending an organisation on the Microsoft security stack. The playbook was drafted with AI assistance under my direction, grounded in the public FBI and Microsoft reporting cited above; implementation in my environment is mine.
+Commissioned and owned by myself from my role defending an organization on the Microsoft security stack. The playbook was drafted with AI assistance under my direction, grounded in the public FBI and Microsoft reporting cited above; implementation in my environment is mine.
